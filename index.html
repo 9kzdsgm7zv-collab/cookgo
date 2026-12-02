@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CookGo ルーレット</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="workspace">
+    <section class="stage" id="stage" aria-label="CookGo 料理ルーレット">
+      <header class="brand-header">
+        <img class="brand-icon" src="assets/cookgo-icon-web.png" alt="">
+        <img class="brand-wordmark" src="assets/cookgo-logo.png" alt="CookGo">
+      </header>
+
+      <div class="roulette" id="results" aria-live="polite">
+        <p class="roulette-line" data-key="meals">?</p>
+        <p class="roulette-line" data-key="calories">?</p>
+        <p class="roulette-line" data-key="preference">?</p>
+        <p class="roulette-line" data-key="appliance">?</p>
+        <p class="roulette-line budget-line" data-key="budget">¥?</p>
+      </div>
+
+      <button class="stage-start" id="stageStart" type="button">スタート</button>
+    </section>
+
+    <nav class="controls" aria-label="操作">
+      <button class="primary-control" id="startButton" type="button">スタート</button>
+      <button class="icon-control" id="resetButton" type="button" title="リセット" aria-label="リセット">↻</button>
+      <button class="icon-control" id="soundButton" type="button" title="サウンド" aria-label="サウンド">♪</button>
+      <button class="icon-control" id="fullscreenButton" type="button" title="全画面" aria-label="全画面">⛶</button>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
